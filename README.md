@@ -49,6 +49,6 @@
 
 ---
 
-## 👤 ผู้พัฒนา (Author)
-
-* Created by **Namjit**
+<p align="center">
+  <i>NJ NAMJIT</i>
+</p>
