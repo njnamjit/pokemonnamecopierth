@@ -1,0 +1,530 @@
+[
+  {
+    "id": 722,
+    "name": "โมคุโร",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 723,
+    "name": "ฟุคุซึโร",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 724,
+    "name": "จูไนเปอร์",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 725,
+    "name": "เนียบี",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 726,
+    "name": "เนียฮีท",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 727,
+    "name": "กาโอกาเอ็น",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 728,
+    "name": "อชิมาริ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 729,
+    "name": "โอชามาริ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 730,
+    "name": "อชิเรน",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 731,
+    "name": "สึสึเคระ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 732,
+    "name": "เครารัปปา",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 733,
+    "name": "โดเดคาบาชิ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 734,
+    "name": "ยังกูส",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 735,
+    "name": "เดคากูส",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 736,
+    "name": "อโกจิมูชิ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 737,
+    "name": "เด็นจิมูชิ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 738,
+    "name": "คุวากานอน",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 739,
+    "name": "มาเค็นคานิ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 740,
+    "name": "เคเค็นคานิ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 741,
+    "name": "โอโดริโดริ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 742,
+    "name": "อบูรี",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 743,
+    "name": "อบูริบง",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 744,
+    "name": "อิวังโค",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 745,
+    "name": "ลูกาลูกัน",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 746,
+    "name": "โยวาชิ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 747,
+    "name": "ฮิโดอิเดะ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 748,
+    "name": "โดฮิโดอิเดะ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 749,
+    "name": "โดโรบังโค",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 750,
+    "name": "บัมบะโดโร",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 751,
+    "name": "ชิซึคุโม",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 752,
+    "name": "โอนิชิซึคุโม",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 753,
+    "name": "คาริคิริ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 754,
+    "name": "รารันเทส",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 755,
+    "name": "เนมาชู",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 756,
+    "name": "มาเชโดะ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 757,
+    "name": "ยาโทโมริ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 758,
+    "name": "เอ็นนิวท์",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 759,
+    "name": "นุยโคกุมะ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 760,
+    "name": "คิเทรุกุมะ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 761,
+    "name": "อมาคาจิ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 762,
+    "name": "อมามาอิโกะ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 763,
+    "name": "อมาโจ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 764,
+    "name": "คิววะวา",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 765,
+    "name": "ยาเรยูตัน",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 766,
+    "name": "นาเกสึเคซารุ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 767,
+    "name": "โคโซคูมูชิ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 768,
+    "name": "กูโซคูมูฉะ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 769,
+    "name": "ซึนาบา",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 770,
+    "name": "ชิโรเดซึนะ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 771,
+    "name": "นามาโคบูชิ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 772,
+    "name": "ไทป์: นัล",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 773,
+    "name": "ซิลวาดี",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 774,
+    "name": "เมเทโน",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 775,
+    "name": "เน็คโคอาลา",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 776,
+    "name": "บาคุกาเมส",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 777,
+    "name": "โทเกะเดมารุ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 778,
+    "name": "มิมิคคิว",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 779,
+    "name": "ฮากิกิชิริ",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 780,
+    "name": "จิจีลอน",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 781,
+    "name": "ดาดาริน",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 782,
+    "name": "จาราโค",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 783,
+    "name": "จารังโก",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 784,
+    "name": "จารารังกา",
+    "gen": 7,
+    "legendary": false
+  },
+  {
+    "id": 785,
+    "name": "คาปู โคเคโค",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 786,
+    "name": "คาปู เทเทฟู",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 787,
+    "name": "คาปู บูลูลู",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 788,
+    "name": "คาปู... เรฮิเร",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 789,
+    "name": "คอสม็อก",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 790,
+    "name": "คอสโมม",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 791,
+    "name": "โซลกาเลโอ",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 792,
+    "name": "ลูนาอาลา",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 793,
+    "name": "อุทซึรอยด์",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 794,
+    "name": "มัสชิบูน",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 795,
+    "name": "เฟโรเช",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 796,
+    "name": "เด็นจูโมคุ",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 797,
+    "name": "เท็คคากูยะ",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 798,
+    "name": "คามิทซึรูกิ",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 799,
+    "name": "อคูจิคิง",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 800,
+    "name": "เนครอสมา",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 801,
+    "name": "มาเกียนา",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 802,
+    "name": "มาร์ชาโดว์",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 803,
+    "name": "เบเวนอม",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 804,
+    "name": "อาโกโยง",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 805,
+    "name": "สึนเดะสึนเดะ",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 806,
+    "name": "ซุกะโด้ง",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 807,
+    "name": "เซราโอรา",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 808,
+    "name": "เมลตัน",
+    "gen": 7,
+    "legendary": true
+  },
+  {
+    "id": 809,
+    "name": "เมลเมทัล",
+    "gen": 7,
+    "legendary": true
+  }
+]

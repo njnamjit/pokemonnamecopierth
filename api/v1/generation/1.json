@@ -1,0 +1,908 @@
+[
+  {
+    "id": 1,
+    "name": "ฟุชิกิดาเนะ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 2,
+    "name": "ฟุชิกิโซ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 3,
+    "name": "ฟุชิกิบานะ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 4,
+    "name": "ฮิโตคาเงะ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 5,
+    "name": "ลิซาร์โดะ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 6,
+    "name": "ลิซาร์ดอน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 7,
+    "name": "เซนิกาเมะ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 8,
+    "name": "คาเมล",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 9,
+    "name": "คาเม็กซ์",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 10,
+    "name": "คาเตอร์ปี",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 11,
+    "name": "ทรานเซล",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 12,
+    "name": "บัตเตอร์ฟรี",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 13,
+    "name": "บีเดิล",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 14,
+    "name": "โคคูน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 15,
+    "name": "สเปียร์",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 16,
+    "name": "ป็อปโปะ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 17,
+    "name": "พีเจียน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 18,
+    "name": "พีเจียต",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 19,
+    "name": "โครัตตา",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 20,
+    "name": "รัตตา",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 21,
+    "name": "โอนิสึซึเมะ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 22,
+    "name": "โอนิดริล",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 23,
+    "name": "อาร์โบ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 24,
+    "name": "อาร์บ็อก",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 25,
+    "name": "พิคาชู",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 26,
+    "name": "ไรชู",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 27,
+    "name": "แซนด์",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 28,
+    "name": "แซนด์แพน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 29,
+    "name": "นิโดรัน♀",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 30,
+    "name": "นิโดรินา",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 31,
+    "name": "นิโดควีน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 32,
+    "name": "นิโดรัน♂",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 33,
+    "name": "นิโดริโน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 34,
+    "name": "นิโดคิง",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 35,
+    "name": "ปิปปี",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 36,
+    "name": "ปิคซี",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 37,
+    "name": "โรคอน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 38,
+    "name": "คิวคอน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 39,
+    "name": "พูริน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 40,
+    "name": "พูคูริน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 41,
+    "name": "ซูแบท",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 42,
+    "name": "โกลแบท",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 43,
+    "name": "นาโซโนะคุสะ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 44,
+    "name": "คุไซฮานะ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 45,
+    "name": "รัฟเฟรเซีย",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 46,
+    "name": "พารัส",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 47,
+    "name": "พาราเซ็คท์",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 48,
+    "name": "คองปัง",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 49,
+    "name": "มอร์ฟอน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 50,
+    "name": "ดิกดา",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 51,
+    "name": "ดักทริโอ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 52,
+    "name": "เนียส",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 53,
+    "name": "เปอร์เซียน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 54,
+    "name": "โคดัก",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 55,
+    "name": "โกลดัก",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 56,
+    "name": "แมนคี",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 57,
+    "name": "โอโคริซารุ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 58,
+    "name": "การ์ดี",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 59,
+    "name": "วินดี",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 60,
+    "name": "เนียวโรโมะ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 61,
+    "name": "เนียวโรโซ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 62,
+    "name": "เนียวโรบอน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 63,
+    "name": "เคซี",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 64,
+    "name": "ยุนเกเรอร์",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 65,
+    "name": "ฟูดิน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 66,
+    "name": "วันริกี",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 67,
+    "name": "โกริกี",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 68,
+    "name": "ไคริกี",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 69,
+    "name": "มาดาซึโบมิ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 70,
+    "name": "อุซึดง",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 71,
+    "name": "อุซึบ็อท",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 72,
+    "name": "เมโนคุราเกะ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 73,
+    "name": "โดคุคุราเกะ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 74,
+    "name": "อิชิซึบูเตะ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 75,
+    "name": "โกโลน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 76,
+    "name": "โกโลเนีย",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 77,
+    "name": "โพนีตะ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 78,
+    "name": "แกลล็อป",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 79,
+    "name": "ยาดง",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 80,
+    "name": "ยาโดรัน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 81,
+    "name": "คอยล์",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 82,
+    "name": "แรคอยล์",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 83,
+    "name": "คาโมเนกิ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 84,
+    "name": "โดโด",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 85,
+    "name": "โดโดริโอ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 86,
+    "name": "เพาเวา",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 87,
+    "name": "จูกอน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 88,
+    "name": "เบโตเบตา",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 89,
+    "name": "เบโตเบตัน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 90,
+    "name": "เชลเดอร์",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 91,
+    "name": "พาร์เชน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 92,
+    "name": "โกส",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 93,
+    "name": "โกสท์",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 94,
+    "name": "เก็งกา",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 95,
+    "name": "อิวาร์ค",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 96,
+    "name": "สลีป",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 97,
+    "name": "สลีปเปอร์",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 98,
+    "name": "แครบ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 99,
+    "name": "คิงเกลอร์",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 100,
+    "name": "บิริริดามา",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 101,
+    "name": "มารุมายน์",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 102,
+    "name": "ทามะทามะ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 103,
+    "name": "นัชชี",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 104,
+    "name": "คาระคาระ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 105,
+    "name": "การะการะ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 106,
+    "name": "ซาวามูลาร์",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 107,
+    "name": "เอบิวาลาร์",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 108,
+    "name": "เบโรรินกา",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 109,
+    "name": "โดกาซ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 110,
+    "name": "มาตาโดกัซ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 111,
+    "name": "ไซฮอร์น",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 112,
+    "name": "ไซดอน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 113,
+    "name": "ลัคกี",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 114,
+    "name": "มอนจารา",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 115,
+    "name": "การูรา",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 116,
+    "name": "ทัททู",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 117,
+    "name": "ซีดรา",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 118,
+    "name": "โทซาคินโตะ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 119,
+    "name": "อซึมาโอ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 120,
+    "name": "ฮิโตเดมัน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 121,
+    "name": "สตาร์มี",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 122,
+    "name": "บาร์เรียด",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 123,
+    "name": "สไตรค์",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 124,
+    "name": "รูจูลา",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 125,
+    "name": "เอเลบู",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 126,
+    "name": "บูเบอร์",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 127,
+    "name": "ไคลอส",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 128,
+    "name": "เคนเทารอส",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 129,
+    "name": "คอยคิง",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 130,
+    "name": "เกียราดอส",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 131,
+    "name": "ลาพลาซ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 132,
+    "name": "เมตามอน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 133,
+    "name": "อีวุย",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 134,
+    "name": "ชาวเวอร์ส",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 135,
+    "name": "ธันเดอร์ส",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 136,
+    "name": "บูสเตอร์",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 137,
+    "name": "โพรีกอน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 138,
+    "name": "ออมไนต์",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 139,
+    "name": "ออมสตาร์",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 140,
+    "name": "คาบูโตะ",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 141,
+    "name": "คาบูท็อปส์",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 142,
+    "name": "พเทอรา",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 143,
+    "name": "คาบิกอน",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 144,
+    "name": "ฟรีเซอร์",
+    "gen": 1,
+    "legendary": true
+  },
+  {
+    "id": 145,
+    "name": "ธันเดอร์",
+    "gen": 1,
+    "legendary": true
+  },
+  {
+    "id": 146,
+    "name": "ไฟเยอร์",
+    "gen": 1,
+    "legendary": true
+  },
+  {
+    "id": 147,
+    "name": "มินิริว",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 148,
+    "name": "ฮาคุริว",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 149,
+    "name": "ไคริว",
+    "gen": 1,
+    "legendary": false
+  },
+  {
+    "id": 150,
+    "name": "มิวทู",
+    "gen": 1,
+    "legendary": true
+  },
+  {
+    "id": 151,
+    "name": "มิว",
+    "gen": 1,
+    "legendary": true
+  }
+]

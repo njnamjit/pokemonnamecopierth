@@ -1,0 +1,434 @@
+[
+  {
+    "id": 650,
+    "name": "ฮาริมารอน",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 651,
+    "name": "ฮาริบอร์ก",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 652,
+    "name": "บริการอน",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 653,
+    "name": "ฟ็อกโกะ",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 654,
+    "name": "เทลนาร์",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 655,
+    "name": "มาฟ็อกซี",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 656,
+    "name": "เคโรมัตซึ",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 657,
+    "name": "เกโคกาชิระ",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 658,
+    "name": "เก็คโคกะ",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 659,
+    "name": "โฮรุบี",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 660,
+    "name": "โฮรูโด",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 661,
+    "name": "ยายาโคมะ",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 662,
+    "name": "ฮิโนยาโคมะ",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 663,
+    "name": "ไฟร์แอโรว์",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 664,
+    "name": "โคฟูคิมูชิ",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 665,
+    "name": "โคฟูไร",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 666,
+    "name": "วิวิญอง",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 667,
+    "name": "ชิชิโกะ",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 668,
+    "name": "คาเอ็นจิชิ",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 669,
+    "name": "ฟลาเบเบ",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 670,
+    "name": "ฟลาเอตเต",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 671,
+    "name": "ฟลาเจส",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 672,
+    "name": "เมเคิล",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 673,
+    "name": "โกโกท",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 674,
+    "name": "ยันชัม",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 675,
+    "name": "โกรอนดะ",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 676,
+    "name": "ทริมเมียน",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 677,
+    "name": "เนียสเปอร์",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 678,
+    "name": "เนียโอนิกซ์",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 679,
+    "name": "ฮิโตทซึกิ",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 680,
+    "name": "นิดังกิล",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 681,
+    "name": "กิลการ์ด",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 682,
+    "name": "ชูชูป",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 683,
+    "name": "เฟรฟุวัน",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 684,
+    "name": "เพร็อพพัฟ",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 685,
+    "name": "เพโรรีม",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 686,
+    "name": "มาอีกะ",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 687,
+    "name": "คาลามาเนโร",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 688,
+    "name": "คาเมเทเทะ",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 689,
+    "name": "กาเมโนเดส",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 690,
+    "name": "คูซูโม",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 691,
+    "name": "ดรามิโดโร",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 692,
+    "name": "อุเด็ปโป",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 693,
+    "name": "บลอสเตอร์",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 694,
+    "name": "เอลิคิเทล",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 695,
+    "name": "เอเลซาร์ด",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 696,
+    "name": "จิโกรัส",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 697,
+    "name": "กาจิโกรัส",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 698,
+    "name": "อมารุส",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 699,
+    "name": "อมารูรูกา",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 700,
+    "name": "นิมเฟีย",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 701,
+    "name": "ลูจาบูล",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 702,
+    "name": "เดเด็นเนะ",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 703,
+    "name": "เมเลซี",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 704,
+    "name": "นูเมรา",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 705,
+    "name": "นูเมล",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 706,
+    "name": "นูเมลกอน",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 707,
+    "name": "เคลฟฟี",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 708,
+    "name": "โบคุเร",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 709,
+    "name": "โอร็อต",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 710,
+    "name": "บาเค็จจะ",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 711,
+    "name": "พัมพ์จิน",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 712,
+    "name": "คาจิคอล",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 713,
+    "name": "เครเบส",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 714,
+    "name": "ออนแบท",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 715,
+    "name": "ออนเวิร์น",
+    "gen": 6,
+    "legendary": false
+  },
+  {
+    "id": 716,
+    "name": "เซอเนียส",
+    "gen": 6,
+    "legendary": true
+  },
+  {
+    "id": 717,
+    "name": "อีเวลทอล",
+    "gen": 6,
+    "legendary": true
+  },
+  {
+    "id": 718,
+    "name": "ซีการ์ด",
+    "gen": 6,
+    "legendary": true
+  },
+  {
+    "id": 719,
+    "name": "ดีแอนซี",
+    "gen": 6,
+    "legendary": true
+  },
+  {
+    "id": 720,
+    "name": "ฮูปา",
+    "gen": 6,
+    "legendary": true
+  },
+  {
+    "id": 721,
+    "name": "โวลเคเนียน",
+    "gen": 6,
+    "legendary": true
+  }
+]

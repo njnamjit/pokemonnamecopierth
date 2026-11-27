@@ -1,0 +1,722 @@
+[
+  {
+    "id": 906,
+    "name": "เนียวฮะ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 907,
+    "name": "เนียโรเต",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 908,
+    "name": "มาสเคอเนีย",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 909,
+    "name": "โฮเกเตอร์",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 910,
+    "name": "อาจิเกเตอร์",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 911,
+    "name": "ลาวด์โบน",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 912,
+    "name": "แคว็กซ์",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 913,
+    "name": "เวลคาโมะ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 914,
+    "name": "เวนิวัล",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 915,
+    "name": "กูร์ตง",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 916,
+    "name": "เพอร์ฟูตง",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 917,
+    "name": "ทามันทูล่า",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 918,
+    "name": "วาไนเดอร์",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 919,
+    "name": "มาเมะบัตตะ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 920,
+    "name": "เอ็กซ์เลก",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 921,
+    "name": "พาโม",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 922,
+    "name": "พาม็อต",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 923,
+    "name": "เพอร์ม็อต",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 924,
+    "name": "วักคาเนซูมิ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 925,
+    "name": "อิกคาเนซูมิ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 926,
+    "name": "พาปิม็อตจิ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 927,
+    "name": "บัลซ์เซล",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 928,
+    "name": "มินีฟ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 929,
+    "name": "โอลีเนียว",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 930,
+    "name": "โอลีวา",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 931,
+    "name": "อิคิริงโกะ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 932,
+    "name": "โคจีโอ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 933,
+    "name": "จีโอซึมู",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 934,
+    "name": "เคียวจีโอน",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 935,
+    "name": "คาร์โบ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 936,
+    "name": "กุเร็นอาร์มา",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 937,
+    "name": "โซเบลดส์",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 938,
+    "name": "ซุพีคา",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 939,
+    "name": "ฮาราบารี",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 940,
+    "name": "ไคเด็น",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 941,
+    "name": "ไทไคเด็น",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 942,
+    "name": "โอราทิฟ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 943,
+    "name": "มาฟีทิฟ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 944,
+    "name": "ชิรุชูลู",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 945,
+    "name": "ทากิงกูลู",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 946,
+    "name": "อาโนะคุสะ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 947,
+    "name": "อาโนะโฮรากุสะ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 948,
+    "name": "โนโนะคุราเกะ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 949,
+    "name": "ริคุคุราเกะ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 950,
+    "name": "กาเคกานิ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 951,
+    "name": "แคปไซจิ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 952,
+    "name": "สโกวิลเลิน",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 953,
+    "name": "ชิกาโรโค",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 954,
+    "name": "เบราคาสุ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 955,
+    "name": "ฮิราฮินะ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 956,
+    "name": "เควสพัตรา",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 957,
+    "name": "คานุจัง",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 958,
+    "name": "นาคานุจัง",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 959,
+    "name": "เดคานุจัง",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 960,
+    "name": "อุมิดิกดา",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 961,
+    "name": "อุมิทริโอ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 962,
+    "name": "โอโตชิโดริ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 963,
+    "name": "นามิอิรุกะ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 964,
+    "name": "อิรุกะแมน",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 965,
+    "name": "โบรรอน",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 966,
+    "name": "โบรโรโรม",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 967,
+    "name": "โมโตโทคาเงะ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 968,
+    "name": "มิมิซึซึ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 969,
+    "name": "คิราเมะ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 970,
+    "name": "คิราฟลอร์",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 971,
+    "name": "โบจิ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 972,
+    "name": "ฮากาด็อก",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 973,
+    "name": "คลามิงโก้",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 974,
+    "name": "อารุคุจิระ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 975,
+    "name": "ฮัลค์จิระ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 976,
+    "name": "มิกาลูซา",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 977,
+    "name": "เฮย์รัชเชอร์",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 978,
+    "name": "ชาริทัตสึ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 979,
+    "name": "โคโนะโยซารุ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 980,
+    "name": "โดะโอ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 981,
+    "name": "ริกิคิริน",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 982,
+    "name": "โนโกก็อจจิ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 983,
+    "name": "โดโดเกซัน",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 984,
+    "name": "งายักษ์",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 985,
+    "name": "หางตะเบ็ง",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 986,
+    "name": "เห็ดคลุ้มคลั่ง",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 987,
+    "name": "เกศากระพือ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 988,
+    "name": "ปีกไล้พสุธา",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 989,
+    "name": "ขนทราย",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 990,
+    "name": "รอยล้อเหล็ก",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 991,
+    "name": "ถุงเหล็ก",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 992,
+    "name": "มือเหล็ก",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 993,
+    "name": "คอเหล็ก",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 994,
+    "name": "แมลงมอธเหล็ก",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 995,
+    "name": "หนามเหล็ก",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 996,
+    "name": "เซบิเอะ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 997,
+    "name": "เซโกล",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 998,
+    "name": "เซเกลฟ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 999,
+    "name": "คอลเลคเรย์",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 1000,
+    "name": "ซาร์ฟโก",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 1001,
+    "name": "ฉงเจี่ยน",
+    "gen": 9,
+    "legendary": true
+  },
+  {
+    "id": 1002,
+    "name": "เป้าเจี้ยน",
+    "gen": 9,
+    "legendary": true
+  },
+  {
+    "id": 1003,
+    "name": "ติ่งลู่",
+    "gen": 9,
+    "legendary": true
+  },
+  {
+    "id": 1004,
+    "name": "อวี้อวี๋",
+    "gen": 9,
+    "legendary": true
+  },
+  {
+    "id": 1005,
+    "name": "จันทร์คำรน",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 1006,
+    "name": "นักรบเหล็ก",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 1007,
+    "name": "โคไรดอน",
+    "gen": 9,
+    "legendary": true
+  },
+  {
+    "id": 1008,
+    "name": "มิไรดอน",
+    "gen": 9,
+    "legendary": true
+  },
+  {
+    "id": 1009,
+    "name": "คลื่นน้ำกระเผื่อม",
+    "gen": 9,
+    "legendary": true
+  },
+  {
+    "id": 1010,
+    "name": "ใบด่างเหล็ก",
+    "gen": 9,
+    "legendary": true
+  },
+  {
+    "id": 1011,
+    "name": "คามิชชู",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 1012,
+    "name": "ฉะเดธ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 1013,
+    "name": "ยาบะโซฉะ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 1014,
+    "name": "อีเนะอินุ",
+    "gen": 9,
+    "legendary": true
+  },
+  {
+    "id": 1015,
+    "name": "มาชิมาชิระ",
+    "gen": 9,
+    "legendary": true
+  },
+  {
+    "id": 1016,
+    "name": "คิจิคิกิซุ",
+    "gen": 9,
+    "legendary": true
+  },
+  {
+    "id": 1017,
+    "name": "โอกาปอง",
+    "gen": 9,
+    "legendary": true
+  },
+  {
+    "id": 1018,
+    "name": "บริดูรัส",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 1019,
+    "name": "คามิสึโอโรจิ",
+    "gen": 9,
+    "legendary": false
+  },
+  {
+    "id": 1020,
+    "name": "เพลิงทะลวง",
+    "gen": 9,
+    "legendary": true
+  },
+  {
+    "id": 1021,
+    "name": "ฟ้าคะนองคลั่ง",
+    "gen": 9,
+    "legendary": true
+  },
+  {
+    "id": 1022,
+    "name": "ศิลาเหล็ก",
+    "gen": 9,
+    "legendary": true
+  },
+  {
+    "id": 1023,
+    "name": "หัวเหล็ก",
+    "gen": 9,
+    "legendary": true
+  },
+  {
+    "id": 1024,
+    "name": "เทราปากอส",
+    "gen": 9,
+    "legendary": true
+  },
+  {
+    "id": 1025,
+    "name": "โมโมวาโร่",
+    "gen": 9,
+    "legendary": true
+  }
+]
