@@ -49,6 +49,114 @@
 
 ---
 
+# Pokémon Thai Names API
+
+API สาธารณะสำหรับดึงรายชื่อโปเกมอนภาษาไทย (Gen 1-9, ID 1-1025) ใช้ฟรี ไม่ต้องสมัคร ไม่ต้องใช้ API key
+
+ข้อมูลชุดเดียวกับเว็บ [DEX-COPY](https://njnamjit.github.io/pokemonnamecopierth/) โดย Namjit
+
+**Base URL**
+
+```
+https://njnamjit.github.io/pokemonnamecopierth/api/v1
+```
+
+## Endpoints
+
+| Endpoint | รายละเอียด |
+|---|---|
+| `/pokemon/index.json` | โปเกมอนทั้งหมด (id, name, gen, isLegendary) |
+| `/names.json` | เฉพาะชื่อไทย เป็นอาเรย์ของข้อความ |
+| `/legendary.json` | เฉพาะระดับตำนาน (Legendary / Mythical) |
+| `/generation/1.json` ถึง `/generation/9.json` | แยกตามเจเนอเรชัน |
+
+ตัวอย่าง URL เต็ม
+
+```
+https://njnamjit.github.io/pokemonnamecopierth/api/v1/generation/1.json
+```
+
+## รูปแบบข้อมูล
+
+```json
+{
+  "id": 25,
+  "name": "พิคาชู",
+  "gen": 1,
+  "isLegendary": false
+}
+```
+
+| ฟิลด์ | ชนิด | ความหมาย |
+|---|---|---|
+| `id` | number | เลขโปเกเด็กซ์แห่งชาติ |
+| `name` | string | ชื่อภาษาไทย |
+| `gen` | number | เจเนอเรชันที่ปรากฏตัวครั้งแรก (1-9) |
+| `isLegendary` | boolean | `true` ถ้าเป็นระดับตำนาน (Legendary / Mythical) |
+
+`/names.json` จะได้เป็นอาเรย์ชื่อล้วนๆ เช่น `["ฟุชิกิดาเนะ", "ฟุชิกิโซ", ...]` เรียงตามลำดับ ID
+
+## ตัวอย่างการใช้งาน
+
+### JavaScript
+
+```js
+const base = "https://njnamjit.github.io/pokemonnamecopierth/api/v1";
+
+// โปเกมอนทั้งหมด
+const pokemon = await fetch(`${base}/pokemon/index.json`).then(r => r.json());
+
+// หาตัวเดียวตาม ID
+const pikachu = pokemon.find(p => p.id === 25);
+console.log(pikachu.name); // พิคาชู
+
+// เฉพาะ Gen 3
+const gen3 = await fetch(`${base}/generation/3.json`).then(r => r.json());
+```
+
+### Python
+
+```python
+import requests
+
+BASE = "https://njnamjit.github.io/pokemonnamecopierth/api/v1"
+
+pokemon = requests.get(f"{BASE}/pokemon/index.json").json()
+names = [p["name"] for p in pokemon if p["gen"] == 1]
+```
+
+### ใช้คู่กับ PokéAPI (เพื่อดึงรูป)
+
+`id` ตรงกับ ID ของ [PokéAPI](https://pokeapi.co/) จึงจับคู่ชื่อไทยกับข้อมูลหรือรูปจากที่นั่นได้
+
+```js
+const id = 25;
+const th = pokemon.find(p => p.id === id);
+const data = await fetch(`https://pokeapi.co/api/v2/pokemon/${id}`).then(r => r.json());
+
+console.log(th.name, data.sprites.front_default);
+```
+
+## หมายเหตุ
+
+- ไฟล์ทั้งหมดเป็น static JSON บน GitHub Pages รองรับ CORS เรียกจากเบราว์เซอร์ของเว็บอื่นได้
+- ไม่มีการกรองด้วย query string (เช่น `?gen=1`) ให้ใช้ไฟล์แยกตาม Gen หรือโหลดทั้งหมดแล้วกรองเอง
+- เมื่อมีการแก้ข้อมูล อาจใช้เวลาไม่กี่นาทีกว่า cache จะอัปเดต
+- ถ้าพบชื่อผิดหรืออยากเสนอการแก้ไข เปิด Issue ใน repo นี้ได้เลย
+
+## เครดิตและลิขสิทธิ์
+
+- ชื่อภาษาไทยอ้างอิงจาก: _(ใส่แหล่งที่มา เช่น เกมภาษาไทยอย่างเป็นทางการ, Wiki ฯลฯ)_
+- Pokémon และชื่อ Pokémon เป็นเครื่องหมายการค้าของ Nintendo, Creatures Inc. และ GAME FREAK inc.
+- โปรเจกต์นี้เป็นโปรเจกต์ของแฟนคลับ ไม่เกี่ยวข้องและไม่ได้รับการรับรองจากเจ้าของลิขสิทธิ์
+
+## ผู้จัดทำ
+
+Namjit
+
+
+---
+
 <p align="center">
   <i>NJ NAMJIT</i>
 </p>
